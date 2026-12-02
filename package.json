@@ -1,6 +1,6 @@
 {
   "name": "nitro-ui-splash-screen",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A splash screen for NitroUI apps: a cover from the first line of JavaScript until the app is ready.",
   "type": "module",
   "module": "src/index.ts",
