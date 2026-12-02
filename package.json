@@ -25,9 +25,7 @@
   ],
   "scripts": {
     "release:check": "npm publish --dry-run",
-    "release": "npm publish && git push --follow-tags",
-    "release:patch": "npm version patch && npm run release",
-    "release:minor": "npm version minor && npm run release"
+    "release": "release-it"
   },
   "keywords": [
     "nitroui",
@@ -51,5 +49,22 @@
   },
   "dependencies": {
     "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8"
+  },
+  "devDependencies": {
+    "release-it": "^21.0.2"
+  },
+  "release-it": {
+    "git": {
+      "commitMessage": "chore: release ${version}",
+      "tagName": "v${version}",
+      "tagAnnotation": "nitroui-splash-screen ${version}",
+      "push": true
+    },
+    "npm": {
+      "publish": true
+    },
+    "github": {
+      "release": false
+    }
   }
 }
