@@ -1,9 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/animate-react-native/nitroui-splash-screen/main/docs/banner-dark.png">
-  <img alt="nitroui-splash-screen" src="https://raw.githubusercontent.com/animate-react-native/nitroui-splash-screen/main/docs/banner.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/animate-react-native/nitro-ui-splash-screen/main/docs/banner-dark.png">
+  <img alt="nitro-ui-splash-screen" src="https://raw.githubusercontent.com/animate-react-native/nitro-ui-splash-screen/main/docs/banner.png">
 </picture>
 
-# nitroui-splash-screen
+# nitro-ui-splash-screen
 
 A splash screen for [NitroUI](https://github.com/margelo/nitro-ui) apps: a cover over the
 whole app, up from the first line of JavaScript until the app says it's ready. It shows a
@@ -16,7 +16,7 @@ and Android.
 ## Install
 
 ```sh
-bun add nitroui-splash-screen
+bun add nitro-ui-splash-screen
 ```
 
 `bun install` runs `react-nitro prepare`, which finds the module by
@@ -30,7 +30,7 @@ Put it up before the app registers, so it's there before the app's first frame:
 ```ts
 // src/index.tsx
 import { registerApp } from 'nitro-ui-renderer'
-import { Splash } from 'nitroui-splash-screen'
+import { Splash } from 'nitro-ui-splash-screen'
 import { App } from './App'
 
 Splash.show({
@@ -47,7 +47,7 @@ Take it down when the first screen has what it needs:
 
 ```tsx
 import { useEffect } from 'react'
-import { Splash } from 'nitroui-splash-screen'
+import { Splash } from 'nitro-ui-splash-screen'
 
 function Home() {
   const { loading } = useData()

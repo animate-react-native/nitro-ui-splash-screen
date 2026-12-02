@@ -1,5 +1,5 @@
 {
-  "name": "nitroui-splash-screen",
+  "name": "nitro-ui-splash-screen",
   "version": "0.1.0",
   "description": "A splash screen for NitroUI apps: a cover from the first line of JavaScript until the app is ready.",
   "type": "module",
@@ -28,8 +28,8 @@
     "release": "release-it"
   },
   "keywords": [
-    "nitroui",
     "nitro-ui",
+    "nitroui",
     "react-nitro",
     "nitro",
     "splash",
@@ -37,13 +37,13 @@
     "ios",
     "android"
   ],
-  "repository": "https://github.com/animate-react-native/nitroui-splash-screen",
+  "repository": "https://github.com/animate-react-native/nitro-ui-splash-screen",
   "author": "catalinmiron <hi@animatereactnative.com> (https://www.animatereactnative.com)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/animate-react-native/nitroui-splash-screen/issues"
+    "url": "https://github.com/animate-react-native/nitro-ui-splash-screen/issues"
   },
-  "homepage": "https://github.com/animate-react-native/nitroui-splash-screen#readme",
+  "homepage": "https://github.com/animate-react-native/nitro-ui-splash-screen#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
@@ -57,7 +57,7 @@
     "git": {
       "commitMessage": "chore: release ${version}",
       "tagName": "v${version}",
-      "tagAnnotation": "nitroui-splash-screen ${version}",
+      "tagAnnotation": "nitro-ui-splash-screen ${version}",
       "push": true
     },
     "npm": {
