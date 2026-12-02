@@ -23,6 +23,12 @@
     "nitrogen/generated",
     "nitro.json"
   ],
+  "scripts": {
+    "release:check": "npm publish --dry-run",
+    "release": "npm publish && git push --follow-tags",
+    "release:patch": "npm version patch && npm run release",
+    "release:minor": "npm version minor && npm run release"
+  },
   "keywords": [
     "nitroui",
     "nitro-ui",
