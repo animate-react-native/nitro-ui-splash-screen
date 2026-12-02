@@ -1,0 +1,21 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "environment": "bare",
+  "cxxNamespace": [
+    "splashscreen"
+  ],
+  "apple": {
+    "moduleName": "NitroSplashScreen"
+  },
+  "android": {
+    "namespace": [
+      "splashscreen"
+    ],
+    "cxxLibName": "NitroSplashScreen"
+  },
+  "ignorePaths": [
+    "**/node_modules",
+    "**/.build",
+    "**/.swiftpm"
+  ]
+}

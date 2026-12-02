@@ -1,0 +1,5 @@
+node_modules/
+nitrogen/generated/
+.build/
+.swiftpm/
+.DS_Store
