@@ -16,10 +16,10 @@ and Android.
 ## Install
 
 ```sh
-bun add github:animate-react-native/nitroui-splash-screen
+bun add nitroui-splash-screen
 ```
 
-It isn't on npm yet. `bun install` runs `react-nitro prepare`, which finds the module by
+`bun install` runs `react-nitro prepare`, which finds the module by
 its `nitro.json`, generates its bindings and links it into both native projects; there's
 nothing to add by hand. Then build the app again (`bun run ios`, `bun run android`).
 
